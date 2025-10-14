@@ -1,0 +1,50 @@
+
+
+
+tr:nth-child(odd){
+    background-color:#f0f8ff;
+    border-bottom: 1px solid black;
+}
+
+tr:nth-child(even){
+    background-color:#f8f8ff;
+    border-bottom: 1px solid black;
+}
+
+table{
+width: 800px;
+    border-collapse: collapse;
+    position: relative;
+    
+    top: 500px;  
+    margin: auto;  
+}
+
+th{
+    background-color: #2f4f4f;
+    
+    color: #f8f8ff;
+}
+
+td{
+    padding:4px;
+    text-align: center;
+}
+
+.nome{
+    text-align: left;
+    
+}
+
+.a{
+    position: relative;
+    margin: auto;
+    left: 50%;
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 10px;
+    border-radius: 10px;
+
+
+}

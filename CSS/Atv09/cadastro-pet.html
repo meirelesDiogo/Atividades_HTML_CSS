@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="preto"><br><br><br><br>
+    <h2>Cadastro De Pet</h2>
+    <br /><br /><br />
+
+    <div class="diogao">
+      <form action="pet.php">
+        <label for="Nome">Nome Do Pet:</label><br />
+        <input type="text" required /><br />
+        <label for="Telefone do Tutor">Telefone Do Tutor:</label><br />
+
+        <input type="text" required /><br />
+        <label for="raça">Raça do Cachorro:</label><br>
+        <select id="racas" name="racas">
+          <option value="pastor-alemao">Pastor Alemão</option>
+          <option value="golden-retriever">Golden Retriever</option>
+          <option value="labrador-retriever">Labrador Retriever</option>
+          <option value="poodle">Poodle</option>
+          <option value="schnauzer">Schnauzer</option>
+          <option value="beagle">Beagle</option>
+          <option value="bullterrier">Bull Terrier</option>
+          <option value="bulldog-frances">Bulldog Francês</option>
+          <option value="boxer">Boxer</option>
+        </select><br><br>
+
+        <input type="submit" value="Cadastrar Pet" class="botao" />
+      </form>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clínica Médica</title>
+    <!-- Link para Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+      :root {
+        --cor-primaria: #4a90e2;
+        --cor-secundaria: #a5d6a7;
+        --cor-terciaria: #ff9f1c;
+        --cor-fundo: #f4f4f9;
+        --cor-texto: #333;
+        --cor-input: #f0f0f0;
+      }
+      #contato input{
+        width: 300px;
+      }
+      input::placeholder{
+        text-align: center;
+      }
+
+      textarea{
+        text-align: center;
+      }
+      
+      #contato textarea{
+        width: 300px;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Arial', sans-serif;
+        background-color: var(--cor-fundo);
+        color: var(--cor-texto);
+        scroll-behavior: smooth; /* Ativa o comportamento de rolagem suave */
+      }
+
+      .nav-bar {
+        background-color: #222;
+        padding: 15px 0;
+        text-align: center;
+      }
+
+      .nav-bar ul {
+        list-style-type: none;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+      }
+
+      .nav-bar a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        position: relative;
+        padding: 8px 15px;
+        transition: color 0.3s;
+      }
+
+      .nav-bar a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -5px;
+        width: 0;
+        height: 3px;
+        background: var(--cor-terciaria);
+        transition: width 0.4s;
+      }
+
+      .nav-bar a:hover {
+        color: var(--cor-terciaria);
+      }
+
+      .nav-bar a:hover::after {
+        width: 100%;
+      }
+
+      section {
+        padding: 50px 10%;
+        text-align: center;
+        opacity: 0;
+        transform: translateY(50px);
+        transition: opacity 0.5s ease, transform 0.5s ease;
+      }
+
+      section.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      #inicio {
+        display: block;
+      }
+
+      .botao {
+        text-decoration: none;
+        background-color: var(--cor-primaria);
+        color: white;
+        padding: 12px 25px;
+        border-radius: 30px;
+        font-size: 18px;
+        transition: background-color 0.3s;
+      }
+
+      .botao:hover {
+        background-color: var(--cor-terciaria);
+      }
+
+      .cartoes {
+        display: flex;
+        justify-content: space-around;
+        gap: 30px;
+        margin-top: 30px;
+      }
+
+      .cartao {
+        background-color: white;
+        border-radius: 15px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        padding: 30px;
+        width: 250px;
+        text-align: center;
+        transition: transform 0.3s ease-in-out;
+      }
+
+      .cartao:hover {
+        transform: translateY(-10px);
+      }
+
+      .cartao i {
+        font-size: 40px;
+        color: var(--cor-primaria);
+        margin-bottom: 15px;
+      }
+
+      /* Estilo da seção de Contato */
+      #contato {
+        background-color: #fff;
+        padding: 50px 10%;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        margin-top: 50px;
+      }
+
+      #contato h3 {
+        font-size: 24px;
+        margin-bottom: 20px;
+        color: var(--cor-primaria);
+      }
+
+      #contato p {
+        font-size: 18px;
+        color: var(--cor-texto);
+        margin-bottom: 30px;
+      }
+
+      /* Estilo do formulário */
+      .form input,
+      .form textarea {
+        width: 100%;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        background-color: var(--cor-input);
+        font-size: 16px;
+      }
+
+      .form textarea {
+        resize: vertical;
+        min-height: 120px;
+      }
+
+      .form button {
+        background-color: var(--cor-primaria);
+        color: white;
+        padding: 12px 30px;
+        border: none;
+        border-radius: 30px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+
+      .form button:hover {
+        background-color: var(--cor-terciaria);
+      }
+
+      /* Responsividade */
+      @media (max-width: 768px) {
+        #contato {
+          padding: 40px 5%;
+        }
+        .form input,
+        .form textarea,
+        .form button {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="tudo">
+      <div class="nav-bar">
+        <nav>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#cadastro" class="scroll-link">Cadastro</a></li>
+            <li><a href="#contato" class="scrool">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <section id="inicio" class="visible">
+        <h2>Bem Vindo a Nossa Clínica</h2>
+        <p>Clínica bem estruturada, pronta para atender você com excelência!</p>
+        <div class="cartoes">
+          <div class="cartao">
+            <i class="fas fa-map-marker-alt"></i>
+            <p>Belo Horizonte, MG</p>
+          </div>
+          <div class="cartao">
+            <i class="fas fa-user-md"></i>
+            <p>Profissionais capacitados para atender você!</p>
+          </div>
+          <div class="cartao">
+            <i class="fas fa-flask"></i>
+            <p>Exames completos para todos os tipos de pacientes!</p>
+          </div>
+        </div>
+        <div class="button"><br><br><br><br>
+          <a href="#cadastro" class="botao">Agende Seu Horário</a>
+        </div>
+      </section>
+
+      <section id="cadastro">
+        <div class="form">
+          <h3>Agendamento de Consulta</h3><br>
+          <form action="cad.php" method="post">
+            <label for="Nome">Nome</label>
+            <input type="text" id="Nome" name="nome" required placeholder="Digite Seu Nome">
+            <label for="Email">Email</label>
+            <input type="email" id="Email" name="email" required placeholder="Digite Seu Email">
+            <label for="Telefone">Telefone</label>
+            <input type="text" id="Telefone" name="telefone" required placeholder="Digite Seu Telefone">
+            <label for="Data">Data Da Consulta</label>
+            <input type="date" id="Data" name="data" required>
+            <label for="Horario">Horário de Entrada</label>
+            <input type="time" id="HorarioEntrada" name="horario_entrada" required>
+            <label for="Horario">Horário de Saída</label>
+            <input type="time" id="HorarioSaida" name="horario_saida" required>
+            <label for="especialidade">Escolha a especialidade:</label>
+            <input list="especialidades" id="especialidade" name="especialidade" placeholder="Escolha uma especialidade" required>
+            <datalist id="especialidades">
+              <option value="Alergista">
+              <option value="Anestesiologista">
+              <option value="Angiologista">
+              <option value="Cardiologista">
+              <option value="Cirurgião geral">
+              <option value="Dermatologista">
+              <option value="Ginecologista">
+              <option value="Neurologista">
+              <option value="Oftalmologista">
+              <option value="Ortopedista">
+              <option value="Pediatra">
+              <option value="Psiquiatra">
+              <option value="Reumatologista">
+            </datalist>
+            <button type="submit" class="botao">Agendar</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="contato" class="visible">
+        <h3>Entre em Contato</h3><br>
+        <p>Se você tiver alguma dúvida, entre em contato conosco através do nosso telefone ou email.</p>
+        <form>
+          <input type="text" placeholder="Seu Nome" required><br><br>
+          <input type="email" placeholder="Seu Email" required><br><br>
+          <textarea placeholder="Sua Mensagem" required></textarea><br><br>
+          <button type="submit" class="botao">Enviar Mensagem</button><br>
+        </form>
+      </section>
+
+    </div>
+
+    <script>
+      // Tornar as seções visíveis quando estiverem na tela
+      window.addEventListener('scroll', function() {
+        const sections = document.querySelectorAll('section');
+        sections.forEach(section => {
+          const rect = section.getBoundingClientRect();
+          if (rect.top < window.innerHeight && rect.bottom >= 0) {
+            section.classList.add('visible');
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

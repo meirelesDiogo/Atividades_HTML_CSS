@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <h1>Formulário </h1>
+    <h2>Digite sua Mensagem</h2>
+    <br><br><br><br>
+    <form action="cadastro.php" method="post">
+      <label >Nome:</label><br>
+      <input type="text" required> <br><br>
+      <label>Email:</label> <br>
+      <input type="email" required><br> <br>
+      <label>Mensagem:</label> <br>
+      <textarea name="mensagem" required placeholder="Digite Sua Mensagem Aqui"></textarea> <br> <br><br>
+      <label >Cidade:</label> <br>
+      <select>
+        <option value="1">Belo Horizonte</option>
+        <option value="2">Contagem</option>
+        <option value="3">Ribeirão das Neves</option>
+        <option value="4">Betim</option>
+        <option value="5">Nova Lima</option>
+        <option value="6">Santa Luzia</option>
+        <option value="7">Vespasiano</option>
+        <option value="8">Ouro Preto</option>
+        <option value="9">Ouro Branco</option>
+        <option value="10">Pedro Leopoldo</option>
+
+      </select>
+      <br><br><br>
+       <input class="botao" type="submit" value="Enviar"/>
+
+
+    </form>
+  </body>
+</html>

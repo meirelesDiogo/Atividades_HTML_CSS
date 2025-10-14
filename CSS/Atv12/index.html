@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      hr {
+        border: 1px solid white;
+      }
+      .cartoes {
+        display: flex;
+        gap: 35px;
+        align-items: center;
+        justify-content: center;
+      }
+      img {
+        border: 1px solid black;
+        border-radius: 19px;
+        height: 200px;
+        width: 360px;
+      }
+      .cartao1 {
+        border: 1px solid black;
+        border-radius: 20px;
+        background-color: white;
+        color: black;
+      }
+
+      .cartao2 {
+        border: 1px solid black;
+        background-color: white;
+        color: black;
+        border-radius: 20px;
+      }
+
+      .cartao3 {
+        border: 1px solid black;
+        background-color: white;
+        color: black;
+        border-radius: 20px;
+      }
+
+      .cartao4 {
+        border: 1px solid black;
+        background-color: white;
+        color: black;
+        border-radius: 20px;
+      }
+
+      p {
+        text-align: center;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+
+      @media (max-width: 450px) {
+        .cartoes {
+          display: flex;
+          flex-direction: column;
+        }
+      }
+
+      h2 {
+        text-align: center;
+        font-size: 30px;
+      }
+      .cartao1:hover {
+        transform: translateY(-6px);
+      }
+      .cartao2:hover {
+        transform: translateY(-6px);
+      }
+      .cartao3:hover {
+        transform: translateY(-6px);
+      }
+
+      .cartao4:hover {
+        transform: translateY(-6px);
+      }
+      h3 {
+        background-color: black;
+        color: white;
+        padding: 8px;
+        text-align: center;
+      }
+      
+      BODY{
+        background-color: black;
+        color: white;
+      }
+      
+h2 > span {
+    position: relative;
+    display: inline-block; 
+    color: red; 
+    vertical-align: bottom; 
+    overflow: hidden; 
+    height: 1.25rem; 
+}
+
+h2 > span > span {
+    display: block; 
+    animation: anim 5s infinite ease;
+}
+
+@keyframes anim {
+    
+    25% {
+        transform: translateY(-130%);
+    } 
+    50% {
+        transform: translateY(-230%); 
+    }
+    75% {
+        transform: translateY(-330%);
+    }
+     
+}
+
+.carros{
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    justify-content: center;
+}
+.carro{
+    background-color: white;
+    color: black;
+    border-radius: 25px;
+}
+.carro:hover{
+    transform: translateY(-6px);
+}
+
+    </style>
+  </head>
+  <body>
+    <div class="tudo">
+      <header>
+        <h2>China Import</h2>
+      </header>
+
+      <div class="conteudo">
+        <h2>
+          Os carros mais  
+          <span>
+            <span>CAROS</span>
+            <span>ESTILOSOS</span>
+            <span>BONITOS</span>
+          </span>
+          de Todo o Mundo
+        </h3>
+      </div>
+
+      <div class="cartoes">
+        <div class="cartao1">
+          <img src="buggati.png" alt="" />
+          <p>Bugatti Centodieci</p>
+        </div>
+        <div class="cartao2">
+          <img src="rools.png" alt="" />
+          <p>Roolls Royce Sweptail</p>
+        </div>
+        <div class="cartao3">
+          <img src="paganni.png" alt="" />
+          <p>Pagani Zonda HP Barchetta</p>
+        </div>
+        <div class="cartao4">
+          <img src="bubu.png" alt="" />
+          <p>Bugatti La Voiture Noire</p>
+        </div><br><br><br><br><br>
+      </div>
+      <hr /><br><br>
+      <div class="carros">
+        <br><br>
+        <div class="carro"><img src="buggati.png" alt="">
+            <p>R$ 80 Milhões</p>
+        </div>
+        <div class="carro"><img src="rools.png" alt="">
+        <p>R$68 Milhões - R$73 Milhões </p></div>
+
+        <div class="carro"><img src="paganni.png" alt="">
+        <p>R$93.6 Milhões</p></div>
+        <div class="carro"><img src="bubu.png" alt="">
+        <p>R$ 93,8 Milhões </p></div>
+      </div>
+
+    </div>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+
+        
+          ul{
+        text-align: center;
+      }
+      li {
+        list-style: none;
+        display: inline;
+        padding: 40px;
+        text-align: center;
+      }
+      li a {
+        text-decoration: none;
+        color: black;
+      }
+
+
+      .conteudo{
+        
+        position: absolute;
+        width: 70%;
+        border: 2px solid black;
+        height: 80%;
+        top: 10%;
+        right: 19%;
+      }
+      
+.cadastro{
+    
+    text-align: center;
+    
+}
+
+
+.botao{
+    background-color: black;
+    transition: background-color 2s;
+    color: white;
+    padding: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+
+.consulta-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.consulta-form {
+  margin-bottom: 20px;
+}
+
+.consulta-form input {
+  padding: 8px;
+  margin-right: 10px;
+  width: 250px;
+}
+
+.consulta-form button {
+  padding: 8px 15px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 2s;
+}
+
+
+
+.resultado {
+  border-top: 1px solid #ddd;
+  padding-top: 15px;
+}
+
+.ul-barra{
+  background-color: gray;
+  margin: 0;
+  padding: 10PX;
+  border: 0;
+
+}
+
+li a:hover{
+  color: white;
+  transition: color 0.5s;
+  text-shadow: 1px 1px red;
+  transition:text-shadow 0.5s;
+}
+ 
+

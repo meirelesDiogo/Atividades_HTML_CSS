@@ -1,0 +1,45 @@
+/* Salve este conteúdo como style.css na mesma pasta do seu index.html */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(120deg, #f0f4f8 0%, #d9e7fa 100%);
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+h1 {
+  text-align: center;
+  margin-top: 40px;
+  color: #2a5298;
+  letter-spacing: 2px;
+}
+h2 {
+  color: #1e3c72;
+  margin-left: 30px;
+  margin-top: 40px;
+  border-left: 4px solid #2a5298;
+  padding-left: 10px;
+}
+ul {
+  list-style: none;
+  padding-left: 40px;
+  margin-bottom: 30px;
+}
+li {
+  margin: 10px 0;
+}
+a {
+  text-decoration: none;
+  color: #2a5298;
+  background: #e3ecfa;
+  padding: 8px 18px;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  font-weight: 500;
+  box-shadow: 0 1px 4px rgba(42, 82, 152, 0.05);
+  display: inline-block;
+}
+a:hover {
+  background: #2a5298;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(42, 82, 152, 0.15);
+}

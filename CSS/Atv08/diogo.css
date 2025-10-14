@@ -1,0 +1,46 @@
+#Fundo {
+  position: absolute;
+  width: 84%;
+  height: 98%;
+  left: 8%;
+  top: 14%;
+  background-color: #f5f5f5;
+  border-radius: 20px;
+}
+
+#menu {
+  position: absolute;
+  width: 98%;
+  left: 1%;
+  top: 1%;
+  background-color: black;
+  border-radius: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+li {
+  list-style: none;
+  display: inline;
+  padding: 80px;
+}
+a {
+  color: #fffafa;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ffdead;
+  text-decoration: none;
+}
+
+#conteudo {
+  position: absolute;
+  width: 98%;
+  height: 90%;
+  left: 1%;
+  top: 9%;
+  border: 2px solid magenta;
+  border-radius: 10px;
+}

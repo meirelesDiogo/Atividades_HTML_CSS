@@ -1,0 +1,65 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+
+
+#fundo{
+    position: absolute;
+    width: 84%;
+    height: 98%;
+    left: 8%;
+    top: 1%;
+    border: 2px solid green;
+    background-image: linear-gradient(to bottom, white,orange);
+    border-radius: 25px;
+}
+
+#banner{
+    position: absolute;
+    width: 98%;
+    height: 15%;
+    left: 1%;
+    top: ;
+    background-color: black;
+    border-radius: 17px;
+    text-align: center;
+}
+
+h1{
+    color: white;
+    font-size: 2rem;
+    text-align: center;
+}
+
+h2{
+    position: relative;
+    left: 20px;
+    color: white;
+    text-align: center;
+}
+
+p{
+    text-align: center;
+    font-size: 19px;
+}
+
+#lef{
+    position: absolute;
+    width: 48%;
+    height: 70%;
+    left: 2px;
+    top: 16%;
+    background-color: orange;
+    border-radius: 20px;
+
+}
+
+#rig{
+    position: absolute;
+    width: 48%;
+    height: 70%;
+    left: 51.5%;
+    top: 16%;
+    background-color: green;
+    border-radius: 25px;
+}

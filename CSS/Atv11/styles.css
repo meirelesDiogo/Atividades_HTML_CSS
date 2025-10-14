@@ -1,0 +1,64 @@
+   /* 
+		  Estilização da página HTML criada
+		  Alterar o código, modificando o ID do CSS de acordo com a página HTML (se necessário)
+		*/
+		
+		.container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 colunas */
+            gap: 20px; /* Espaçamento entre os cards */
+			padding: 20px;
+			align-items: center;
+        }
+
+        .card {
+            height: 240px;
+			width: 330.33px;
+            background-color: rgba(240, 240, 240, 0.91);
+            border-radius: 8px;
+			border: 2px solid red;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+		
+		.card:hover {
+		              transform:scale(1.1) translate(2px, 2px);
+		            }
+		
+		body {
+		       background-image: url(fundo.jpg);
+			   background-size: cover;
+		     }
+			 
+			 
+		#luigi{
+		       background-image: url(image.png);
+			   background-size: cover;
+		      }
+			  
+		#bowser{
+		        background-image: url(image\ copy.png);
+			    background-size: cover;
+		       }
+			  
+	    #waluigi{
+		         background-image: url(image\ copy\ 2.png);
+			     background-size: cover;
+		        }
+				
+		#mario{
+		        background-image: url(image\ copy\ 3.png);
+			    background-size: cover;
+		      }		
+			  
+		#parakoopa{
+		           background-image: url(image\ copy\ 4.png);
+			       background-size: cover;
+		          }
+				  
+		#lakitu{
+		        background-image: url(image\ copy\ 5.png);
+			    background-size: cover;
+		       }

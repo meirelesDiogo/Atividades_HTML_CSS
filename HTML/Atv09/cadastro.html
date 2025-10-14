@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="nav-barra"> 
+
+        <ul class="ul-barra">
+            <li class="li-barra"><a href="index.html">Inicio</a></li>
+            <li class="li-barra"><a href="p1.html">Video 1</a></li>
+            <li class="li-barra"><a href="p2.html">Video 2</a></li>
+            <li class="li-barra"><a href="p3.html">Video 3</a></li>
+            <li class="li-barra"><a href="p4.html">Video 4</a></li>
+            <li class="li-barra"><a href="p5.html">Video 5</a></li>
+            <li class="li-barra"><a href="p6.html">Video 6</a></li>
+             <li class="li-barra"><a href="cadastro.html">Cadastro</a></li>
+
+        </ul>
+    </nav>
+
+    <form action="cadastro.php" method="post"><br><br>
+        <label for="nome">Nome:</label><br><br>
+        <input type="text" name="Nome" placeholder="Digite Seu Nome" required>        
+        <br><br><br><br>
+        <label for="Email">Email:</label><br><br>
+        <input type="email" name="Email" required placeholder="Digite Seu Email"><br><br><br><br>
+        <label for="Mensagem">Mensagem:</label><br><br>
+        <textarea name="Mensagem" id="" required placeholder="Digite Aqui Sua Mensagem"></textarea><br><br><br><br>
+        <label for="cidade">Cidade:</label><br><br>
+    <input list="cidadesMG" id="cidade" name="cidade" placeholder="Digite ou selecione uma cidade" required>
+    
+    <datalist id="cidadesMG">
+        <option value="Belo Horizonte">
+        <option value="Uberlândia">
+        <option value="Contagem">
+        <option value="Juiz de Fora">
+        <option value="Betim">
+        <option value="Montes Claros">
+        <option value="Ribeirão das Neves">
+        <option value="Uberaba">
+        <option value="Governador Valadares">
+        <option value="Ipatinga">
+        <option value="Sete Lagoas">
+        <option value="Divinópolis">
+        <option value="Santa Luzia">
+        <option value="Ibirité">
+        <option value="Poços de Caldas">
+        <option value="Patos de Minas">
+        <option value="Teófilo Otoni">
+        <option value="Barbacena">
+        <option value="Varginha">
+        <option value="Pouso Alegre">
+    </datalist><br><br><br><br>
+    
+        <button class="Clique" type="submit">Enviar</button>
+        
+
+
+    </form>
+
+</body>
+</html>

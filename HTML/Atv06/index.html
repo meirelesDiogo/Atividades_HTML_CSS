@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clientes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <form action="clientes.php" method="post">
+      <fieldset>
+        <table>
+          <tr>
+            <td><label>Nome</label></td>
+            <td><input type="text" maxlength="5" required /></td>
+          </tr>
+          <tr>
+            <td><label>Data De Nascimento</label></td>
+            <td><input type="date" /></td>
+          </tr>
+          <tr>
+            <td><label>Telefone</label></td>
+            <td><input type="text" maxlength="10" required /></td>
+          </tr>
+          <tr>
+            <td><label>Endereço</label></td>
+            <td><input type="text" maxlength="30" required /></td>
+          </tr>
+          <tr>
+            <td><label>UF</label></td>
+            <td>
+              <select>
+                <option value="1">Belo Horizonte</option>
+                <option value="2">Betim</option>
+                <option value="3">Pedro Leopoldo</option>
+                <option value="4">Santa Luzia</option>
+                <option value="5">Santa Lucia</option>
+                <option value="6">Contagem</option>
+                <option value="7">Ribeirão das Neves</option>
+                <option value="8">Itabira</option>
+                <option value="9">Ravena</option>
+                <option value="10">Venda Nova</option>
+                <option value="11">Savassi</option>
+                <option value="12">Barreiro</option>
+                <option value="13">Ouro Preto</option>
+                <option value="14">Ouro Branco</option>
+                <option value="15">Vera Cruz</option>
+                <option value="16">Cruzeiro</option>
+                <option value="17">São Lucas</option>
+                <option value="18">São Gabriel</option>
+                <option value="19">Santa Tereza</option>
+                <option value="20">Cidade Nova</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2"><input type="submit" value="Cadastrar" /></td>
+          </tr>
+        </table>
+      </fieldset>
+    </form>
+  </body>
+</html>
